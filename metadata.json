@@ -1,0 +1,6 @@
+{
+  "name": "S7R-d {Doc-Organizer}",
+  "description": "Smart Document Organizer & Auto File Manager with chronological Year > Month > Date structuring, real-time live monitor, custom KPK Peshawar stamp duty print templates, MS Office suite integration, integrated OCR intelligence, secure vault locks, Google Drive & OneDrive synchronization, and WhatsApp messaging dispatch.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
