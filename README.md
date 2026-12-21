@@ -4,6 +4,12 @@ Smart document organizer and auto file manager for legal and office work. Organi
 
 Part of the **S7R-d [Built Different]** project line.
 
+## Screenshots
+
+<p align="center"><img src="dashboard.png" alt="Dashboard" width="32%"> <img src="docx-sorter.png" alt="DOCX Sorter" width="32%"> <img src="repair-center.png" alt="Repair Center" width="32%"></p>
+
+<sub>Screenshots use the app's built-in sample data.</sub>
+
 ## Run locally
 
 Requires Node.js 18+.
